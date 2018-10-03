@@ -12,9 +12,9 @@ Pre Deploy
 	
 Post Deploy
 
--      Server : ruby upgrade,  fits upgrade,   
--      Install database migrations : rails Hyrax:install migrations rails db:????
+-  Server : ruby upgrade,  fits upgrade,   
+-  Install database migrations : rails Hyrax:install migrations rails db:????
 -  Collection Type task that creates a default collection type.
--      Collection Type task to add collection type and permissions to collections. 
--      Flip Private Files to Hidden.
--      Set Featured content (Collection, Researcher, Work)
+-  Collection Type task to add collection type and permissions to collections. 
+-  Flip Private Files to Hidden.
+-  Set Featured content (Collection, Researcher, Work)
