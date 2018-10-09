@@ -4,20 +4,25 @@
 * Environment
 
 ### Sunset the DRC
-* Code
+* Code & release
 * Move all content to Scholar, etc.
+* Shut down servers
 
 ### Sunset Luna
-* Code
+* Code & release
 * Move all content to Scholar, etc.
+* Shut down servers
 
 ### Support new library owned content (archives, etc.)
-* Code
+* Code & release
 
 ### APTrust exports
 * Code
+* perform exports (scheduled?)
 
 ### New Integrations
-* Code
+* Code & release
 
 ### Ingest remaining large files into Scholar
+* Determine best steps to ingest large files
+* Notify owners
