@@ -1,3 +1,6 @@
 ### Planning
 * [Scholar 4.0 Release Tasks](Scholar-4-Release-Tasks)
 * [Scholar@UC UCrate Merge Plan](Scholar@UC---UCrate-Merge-Plan)
+
+### Resources
+* [Setting up a development app for an admin user](Setting-up-a-development-app-for-an-admin-user)
