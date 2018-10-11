@@ -1,4 +1,4 @@
-### Scholar 4.0 Release
+### Scholar 4.0 Release (November 2018)
 * Code
 * Migration
 * Environment
