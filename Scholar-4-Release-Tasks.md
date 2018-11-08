@@ -5,8 +5,8 @@ Pre Deploy
 - [Consider strategy for making production unavailable to public during upgrade](https://github.com/uclibs/ucrate/issues/501)
 - [Update bamboo deploy scripts](https://github.com/uclibs/ucrate/issues/433)
 - [Security Scan](https://github.com/uclibs/ucrate/issues/502)
-- Communications to users
-- Manifest Works, Users, Collections, …..
+- [Communications to users](https://github.com/uclibs/ucrate/issues/503)
+- [Manifest Works, Users, Collections, etc.](https://github.com/uclibs/ucrate/issues/504)
 - Change Management
 	
 Post Deploy
