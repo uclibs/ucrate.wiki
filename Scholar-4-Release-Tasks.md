@@ -5,7 +5,7 @@ Pre Deploy
 - List of collections that have added avatars
 - Manifest Works, Users, Collections, …..
 - Consider strategy for making production unavailable to public during upgrade.
-- #381 Update bamboo deploy scripts
+- [Update bamboo deploy scripts](https://github.com/uclibs/ucrate/issues/433)
 - Security Scan
 - Communications to users
 - Change Management
@@ -17,4 +17,4 @@ Post Deploy
 -  Collection Type task that creates a default collection type.
 -  Collection Type task to add collection type and permissions to collections. 
 -  Flip Private Files to Hidden.
--  #448 Set Featured content (Collection, Researcher, Work)
+-  [Set Featured content (Collection, Researcher, Work)](https://github.com/uclibs/ucrate/issues/448)
