@@ -1,7 +1,7 @@
 Scholar 4.0 Release Tasks
 
 Pre Deploy
-- [https://github.com/uclibs/ucrate/issues/451](Verify Checksums in Scholar/Fedora with fixity rake tasks in hyrax - Production Scholar)
+- [Verify Checksums in Scholar/Fedora with fixity rake tasks in hyrax - Production Scholar (https://github.com/uclibs/ucrate/issues/451)
 - List of collections that have added avatars
 - Manifest Works, Users, Collections, …..
 - Consider strategy for making production unavailable to public during upgrade.
