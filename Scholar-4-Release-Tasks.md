@@ -4,7 +4,7 @@ Pre Deploy
 - [List of collections that have added avatars - notify owners](https://github.com/uclibs/ucrate/issues/500)
 - [Consider strategy for making production unavailable to public during upgrade](https://github.com/uclibs/ucrate/issues/501)
 - [Update bamboo deploy scripts](https://github.com/uclibs/ucrate/issues/433)
-- Security Scan
+- [Security Scan](https://github.com/uclibs/ucrate/issues/502)
 - Communications to users
 - Manifest Works, Users, Collections, …..
 - Change Management
