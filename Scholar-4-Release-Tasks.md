@@ -7,7 +7,7 @@ Pre Deploy
 - [Security Scan](https://github.com/uclibs/ucrate/issues/502)
 - [Communications to users](https://github.com/uclibs/ucrate/issues/503)
 - [Manifest Works, Users, Collections, etc.](https://github.com/uclibs/ucrate/issues/504)
-- Change Management
+- [Change Management](https://github.com/uclibs/ucrate/issues/505)
 	
 Post Deploy
 
