@@ -1,5 +1,5 @@
 Pre Deploy
-- [Run through manual test script]((https://github.com/uclibs/ucrate/issues/104)
+- [Run through manual test script](https://github.com/uclibs/ucrate/issues/104)
 - [Verify Checksums in Scholar/Fedora with fixity rake tasks in hyrax - Production Scholar](https://github.com/uclibs/ucrate/issues/451)
 - List of collections that have added avatars
 - Manifest Works, Users, Collections, …..
