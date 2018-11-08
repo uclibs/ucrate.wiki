@@ -1,14 +1,14 @@
 Scholar 4.0 Release Tasks
 
 Pre Deploy
-- [ ] #451 Verify Checksums in Scholar/Fedora with fixity rake tasks in hyrax. (Production Scholar)
-- 	List of collections that have added avatars
-- 	Manifest Works, Users, Collections, …..
-- 	Consider strategy for making production unavailable to public during upgrade.
-- 	#381 Update bamboo deploy scripts
-- 	Security Scan
-- 	Communications to users
-- 	Change Management
+- #451 Verify Checksums in Scholar/Fedora with fixity rake tasks in hyrax. (Production Scholar)
+- List of collections that have added avatars
+- Manifest Works, Users, Collections, …..
+- Consider strategy for making production unavailable to public during upgrade.
+- #381 Update bamboo deploy scripts
+- Security Scan
+- Communications to users
+- Change Management
 	
 Post Deploy
 
