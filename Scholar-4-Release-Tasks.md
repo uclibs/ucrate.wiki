@@ -1,7 +1,7 @@
 Pre Deploy
 - [Run through manual test script](https://github.com/uclibs/ucrate/issues/104)
 - [Verify Checksums in Scholar/Fedora with fixity rake tasks in hyrax - Production Scholar](https://github.com/uclibs/ucrate/issues/451)
-- List of collections that have added avatars
+- [List of collections that have added avatars - notify owners](https://github.com/uclibs/ucrate/issues/500)
 - Manifest Works, Users, Collections, …..
 - Consider strategy for making production unavailable to public during upgrade.
 - [Update bamboo deploy scripts](https://github.com/uclibs/ucrate/issues/433)
