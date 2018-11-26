@@ -35,4 +35,8 @@ Post Deploy
 
 -  Flip Private Files to Hidden.
 
+- On the solr server:
+    - copy https://raw.githubusercontent.com/uclibs/ucrate/develop/solr/config/solrconfig.xml to /var/solr/data/collection1/conf/solrconfig.xml
+    - copy https://raw.githubusercontent.com/uclibs/ucrate/develop/solr/config/schema.xml to /var/solr/data/collection1/conf/schema.xml
+
 -  [Set Featured content (Collection, Researcher, Work)](https://github.com/uclibs/ucrate/issues/448)
