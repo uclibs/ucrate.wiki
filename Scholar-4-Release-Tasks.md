@@ -11,7 +11,11 @@ Pre Deploy
 	
 Post Deploy
 
--  Server : ruby upgrade, fits upgrade,   
+-  Ruby upgrade to 2.5.3
+  - wget https://cache.ruby-lang.org/pub/ruby/2.5/ruby-2.5.3.tar.gz
+  - tar -xzf ruby-2.5.3.tar.gz
+  - 
+-  Fits upgrade?
 -  Install database migrations : rails Hyrax:install migrations rails db:????
 -  Collection Type task that creates a default collection type.
 -  Collection Type task to add collection type and permissions to collections. 
