@@ -12,6 +12,7 @@ Pre Deploy
 Post Deploy
 
 -  Ruby upgrade to 2.5.3
+    - `sudo yum install readline-devel`
     - `wget https://cache.ruby-lang.org/pub/ruby/2.5/ruby-2.5.3.tar.gz`
     - `tar -xzf ruby-2.5.3.tar.gz`
     - `sudo rm -rf /usr/bin/rake`
