@@ -12,8 +12,13 @@ Pre Deploy
 Post Deploy
 
 -  Ruby upgrade to 2.5.3
-    - wget https://cache.ruby-lang.org/pub/ruby/2.5/ruby-2.5.3.tar.gz
-    - tar -xzf ruby-2.5.3.tar.gz
+    - `wget https://cache.ruby-lang.org/pub/ruby/2.5/ruby-2.5.3.tar.gz`
+    - `tar -xzf ruby-2.5.3.tar.gz`
+    - `sudo rm -rf /usr/bin/rake`
+    - `cd ruby-2.5.3`
+    - `sudo ./configure --prefix=/usr`
+    - `sudo /usr/bin/make`
+    - `sudo /usr/bin/make install`
 -  Fits upgrade?
 -  Install database migrations : rails Hyrax:install migrations rails db:????
 -  Collection Type task that creates a default collection type.
