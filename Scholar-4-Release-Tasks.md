@@ -20,9 +20,19 @@ Post Deploy
     - `sudo ./configure --prefix=/usr`
     - `sudo /usr/bin/make`
     - `sudo /usr/bin/make install`
+
 -  Fits upgrade?
--  Install database migrations : rails Hyrax:install migrations rails db:????
--  Collection Type task that creates a default collection type.
--  Collection Type task to add collection type and permissions to collections. 
+
+- Run the database migrations
+    - `rails hyrax:install:migrations`
+    - `rails db:migrate`
+
+- Create default collection types
+    - `bundle exec rails hyrax:default_collection_types:create`
+
+- Migrate collections
+    - `bundle exec rails hyrax:migrate:add_collection_type_and_permissions_to_collections`
+
 -  Flip Private Files to Hidden.
+
 -  [Set Featured content (Collection, Researcher, Work)](https://github.com/uclibs/ucrate/issues/448)
