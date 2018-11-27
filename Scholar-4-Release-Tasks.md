@@ -11,6 +11,8 @@ Pre Deploy
 	
 Deploy
 
+- Block access to scholar.uc.edu
+
 -  Ruby upgrade to 2.5.3
     - `sudo yum install readline-devel`
     - `wget https://cache.ruby-lang.org/pub/ruby/2.5/ruby-2.5.3.tar.gz`
@@ -45,5 +47,9 @@ Deploy
     - copy https://raw.githubusercontent.com/uclibs/ucrate/develop/solr/config/schema.xml to /var/solr/data/collection1/conf/schema.xml
 
 - Solr reindex?
+
+- Test that everything works
+
+- Re-enable user access to scholar.uc.edu
 
 -  [Set Featured content (Collection, Researcher, Work)](https://github.com/uclibs/ucrate/issues/448)
