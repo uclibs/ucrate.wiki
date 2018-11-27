@@ -34,6 +34,7 @@ Deploy
 
 - Bamboo deploy
     - update line: export PATH=$PATH:/srv/apps/.gem/ruby/2.5.0/bin
+    - update line: bundle install --without development test
     - remove line: copy_config_bamboo.sh
     - add line: cp /srv/apps/scholar-dev.variables /srv/apps/curate/curate_uc-STAGE/.env.development.local
 
