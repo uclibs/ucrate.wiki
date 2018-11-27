@@ -23,7 +23,14 @@ Deploy
     - `sudo /usr/bin/make`
     - `sudo /usr/bin/make install`
 
--  Fits upgrade?
+-  Fits upgrade
+    - `cd /opt/fits/`
+    - `sudo mv fits fits-old`
+    - `sudo wget https://projects.iq.harvard.edu/files/fits/files/fits-1.0.5.zip`
+    - `sudo unzip fits-1.0.5.zip`
+    - `sudo mv fits-1.0.5 fits`
+    - `sudo chmod a+x fits/fits.sh`
+    - `fits.sh -v`
 
 - Bamboo deploy
     - update line: export PATH=$PATH:/srv/apps/.gem/ruby/2.5.0/bin
