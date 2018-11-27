@@ -9,7 +9,7 @@ Pre Deploy
 - [Manifest Works, Users, Collections, etc.](https://github.com/uclibs/ucrate/issues/504)
 - [Change Management](https://github.com/uclibs/ucrate/issues/505)
 	
-Post Deploy
+Deploy
 
 -  Ruby upgrade to 2.5.3
     - `sudo yum install readline-devel`
@@ -22,6 +22,11 @@ Post Deploy
     - `sudo /usr/bin/make install`
 
 -  Fits upgrade?
+
+- Bamboo deploy
+    - update line: export PATH=$PATH:/srv/apps/.gem/ruby/2.5.0/bin
+    - remove line: copy_config_bamboo.sh
+    - add line: cp /srv/apps/scholar-dev.variables /srv/apps/curate/curate_uc-STAGE/.env.development.local
 
 - Run the database migrations
     - `rails hyrax:install:migrations`
