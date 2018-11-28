@@ -40,7 +40,7 @@ Deploy
     - add line: cp /srv/apps/scholar-dev.variables /srv/apps/curate/curate_uc-STAGE/.env.development.local
 
 - Run the database migrations
-    - `rails hyrax:install:migrations`
+    - ??? `rails hyrax:install:migrations` ???
     - `rails db:migrate`
 
 - Create default collection types
