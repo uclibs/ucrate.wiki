@@ -38,6 +38,7 @@ Deploy
     - update line: bundle install --without development test
     - remove line: copy_config_bamboo.sh
     - add line: cp /srv/apps/scholar-dev.variables /srv/apps/curate/curate_uc-STAGE/.env.development.local
+    - disable line: bundle exec rake db:migrate
 
 - Run the database migrations
     - ??? `rails hyrax:install:migrations` ???
@@ -60,5 +61,7 @@ Deploy
 - Test that everything works
 
 - Re-enable user access to scholar.uc.edu
+
+- Re-enable db:migrate line in Bamboo deploy script
 
 -  [Set Featured content (Collection, Researcher, Work)](https://github.com/uclibs/ucrate/issues/448)
