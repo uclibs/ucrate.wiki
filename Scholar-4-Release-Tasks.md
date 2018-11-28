@@ -13,6 +13,8 @@ Deploy
 
 - Block access to scholar.uc.edu
 
+- Backup the database
+
 -  Ruby upgrade to 2.5.3
     - `sudo yum install readline-devel`
     - `wget https://cache.ruby-lang.org/pub/ruby/2.5/ruby-2.5.3.tar.gz`
