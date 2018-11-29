@@ -43,7 +43,6 @@ Deploy
     - disable line: bundle exec rake db:migrate
 
 - Run the database migrations
-    - ??? `rails hyrax:install:migrations` ???
     - `rails db:migrate`
 
 - Create default collection types
