@@ -54,8 +54,6 @@ Deploy
 - Migrate collections
     - `bundle exec rails hyrax:migrate:add_collection_type_and_permissions_to_collections`
 
--  Flip Private Files to Hidden.
-
 - On the solr server:
     - copy https://raw.githubusercontent.com/uclibs/ucrate/develop/solr/config/solrconfig.xml to /var/solr/data/collection1/conf/solrconfig.xml
     - copy https://raw.githubusercontent.com/uclibs/ucrate/develop/solr/config/schema.xml to /var/solr/data/collection1/conf/schema.xml
@@ -63,6 +61,8 @@ Deploy
 - Solr reindex
     - `bundle exec rails console production`
     - `ActiveFedora::Base.reindex_everything`
+
+-  Flip Private Files to Hidden.
 
 - Test that everything works
 
