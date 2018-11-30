@@ -35,6 +35,7 @@ Deploy
     - `fits.sh -v`
 
 - Bamboo deploy changes
+    - add line: export RAILS_ENV=production
     - update line: export PATH=$PATH:/srv/apps/.gem/ruby/2.5.0/bin
     - update line: export PATH=$PATH:/opt/fits/fits
     - update line: bundle install --without development test
