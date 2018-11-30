@@ -11,7 +11,7 @@ Do the following steps in order (In the ucrate root directory):
 1. Note: You may need to run the following commands in the rails console (`rails console`) <br/>
 `AdminSet.find('admin_set/default').delete`<br/>
 `ActiveFedora::Base.eradicate('admin_set/default')`
-1. Create the default Admin Set <br/>
+1. Create the default Admin Set (may need to run twice) <br/>
 `bin/rails hyrax:default_admin_set:create`
 1. Create default collection types <br/>
 `bundle exec rails hyrax:default_collection_types:create`
