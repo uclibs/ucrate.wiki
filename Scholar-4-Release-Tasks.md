@@ -34,15 +34,15 @@ Deploy
     - `sudo chmod a+x fits/fits.sh`
     - `fits.sh -v`
 
-- Bamboo deploy
+- Bamboo deploy changes
     - update line: export PATH=$PATH:/srv/apps/.gem/ruby/2.5.0/bin
     - update line: export PATH=$PATH:/opt/fits/fits
     - update line: bundle install --without development test
     - remove line: copy_config_bamboo.sh
     - add line: cp /srv/apps/scholar-dev.variables /srv/apps/curate/curate_uc-STAGE/.env.development.local
+    - change the source repository to ucrate
 
-- Run the database migrations
-    - `rails db:migrate`
+- Run the Bamboo deploy
 
 - Create default collection types
     - `bundle exec rails hyrax:default_collection_types:create`
