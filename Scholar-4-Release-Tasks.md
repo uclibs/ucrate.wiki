@@ -44,6 +44,9 @@ Deploy
 
 - Run the Bamboo deploy
 
+- Turn on detailed errors in config/environments/production.rb
+    - `config.consider_all_requests_local = true`
+
 - Create default collection types
     - `bundle exec rails hyrax:default_collection_types:create`
 
@@ -61,6 +64,9 @@ Deploy
     - `ActiveFedora::Base.reindex_everything`
 
 - Test that everything works
+
+- Turn off detailed errors in config/environments/production.rb
+    - `config.consider_all_requests_local = false`
 
 - Re-enable user access to scholar.uc.edu
 
