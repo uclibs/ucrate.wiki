@@ -57,6 +57,7 @@ Deploy
 - On the solr server:
     - copy https://raw.githubusercontent.com/uclibs/ucrate/develop/solr/config/solrconfig.xml to /var/solr/data/collection1/conf/solrconfig.xml
     - copy https://raw.githubusercontent.com/uclibs/ucrate/develop/solr/config/schema.xml to /var/solr/data/collection1/conf/schema.xml
+    - Restart solr
 
 - Solr reindex
     - `bundle exec rails console production`
