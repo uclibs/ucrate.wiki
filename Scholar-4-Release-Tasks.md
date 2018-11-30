@@ -56,7 +56,9 @@ Deploy
     - copy https://raw.githubusercontent.com/uclibs/ucrate/develop/solr/config/solrconfig.xml to /var/solr/data/collection1/conf/solrconfig.xml
     - copy https://raw.githubusercontent.com/uclibs/ucrate/develop/solr/config/schema.xml to /var/solr/data/collection1/conf/schema.xml
 
-- Solr reindex?
+- Solr reindex
+    - `bundle exec rails console production`
+    - `ActiveFedora::Base.reindex_everything`
 
 - Test that everything works
 
