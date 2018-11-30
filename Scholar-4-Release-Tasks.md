@@ -38,7 +38,6 @@ Deploy
     - add line: export RAILS_ENV=production
     - update line: export PATH=$PATH:/srv/apps/.gem/ruby/2.5.0/bin
     - update line: export PATH=$PATH:/opt/fits/fits
-    - update line: bundle install --without development test
     - remove line: copy_config_bamboo.sh
     - add line: cp /srv/apps/scholar-dev.variables /srv/apps/curate/curate_uc-STAGE/.env.development.local
     - change the source repository to ucrate
@@ -59,7 +58,7 @@ Deploy
     - copy https://raw.githubusercontent.com/uclibs/ucrate/develop/solr/config/schema.xml to /var/solr/data/collection1/conf/schema.xml
     - Restart solr
 
-- Solr reindex
+- Solr reindex?
     - `bundle exec rails console production`
     - `ActiveFedora::Base.reindex_everything`
 
