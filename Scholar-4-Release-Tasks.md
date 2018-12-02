@@ -71,4 +71,6 @@ Deploy
 
 - Re-enable user access to scholar.uc.edu
 
+- Update cronjobs to use ruby 2.5
+
 -  [Set Featured content (Collection, Researcher, Work)](https://github.com/uclibs/ucrate/issues/448)
