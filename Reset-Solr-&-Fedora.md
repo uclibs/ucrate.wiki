@@ -1,7 +1,8 @@
 Do the following steps in order (In the ucrate root directory):
 
 1. Clean Solr <br/>
-`solr_wrapper -d solr/config/ --collection_name hydra-development clean`
+`solr_wrapper -d solr/config/ --collection_name hydra-development clean`<br/>
+`solr_wrapper -d solr/config/ --collection_name hydra-test clean`
 1. Start Solr <br/>
 `solr_wrapper -d solr/config/ --collection_name hydra-development`
 1. Remove the fedora directory <br/>
