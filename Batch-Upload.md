@@ -6,4 +6,4 @@ Rake task syntax:
 ### CSV Format
 
 * Tab delimted, no quotes surrounding fields; use LibreOffice for spreadsheet output for best results (don't use excel).
-* [Sample works .tsv]('https://uc.box.com/s/kmzfkvx1u1j8pqua8uehmxgw1zvb2jqi')
+* [Sample works .tsv](https://uc.box.com/s/kmzfkvx1u1j8pqua8uehmxgw1zvb2jqi)
