@@ -15,7 +15,7 @@ Deploy
 
 - Block access to scholar.uc.edu
 
-- Backup the rails database
+- Backup the rails database<br />`mysqldump curate -h ucdbeil6.private -u curate --port=3306 -p > production.mysqldump`
 
 - Backup the curate_uc directories on each web server
 
