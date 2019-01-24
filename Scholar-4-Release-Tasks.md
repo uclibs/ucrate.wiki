@@ -50,6 +50,8 @@ Deploy
 
 - Run the Bamboo deploy
 
+- Disable logins again
+
 - Turn on detailed errors in config/environments/production.rb
     - `config.consider_all_requests_local = true`
 
@@ -64,7 +66,7 @@ Deploy
     - copy https://raw.githubusercontent.com/uclibs/ucrate/develop/solr/config/schema.xml to /var/solr/data/collection1/conf/schema.xml
     - Restart solr
 
-- Solr reindex?
+- Solr reindex
     - `bundle exec rails console production`
     - `ActiveFedora::Base.reindex_everything`
 
@@ -78,5 +80,3 @@ Deploy
 - Re-enable user access to scholar.uc.edu
 
 - Update cronjobs to use ruby 2.5
-
--  [Set Featured content (Collection, Researcher, Work)](https://github.com/uclibs/ucrate/issues/448)
