@@ -56,10 +56,10 @@ Deploy
     - `config.consider_all_requests_local = true`
 
 - Create default collection types
-    - `bundle exec rails hyrax:default_collection_types:create`
+    - `RAILS_ENV=production bundle exec rails hyrax:default_collection_types:create`
 
 - Migrate collections
-    - `bundle exec rails hyrax:migrate:add_collection_type_and_permissions_to_collections`
+    - `RAILS_ENV=production bundle exec rails hyrax:migrate:add_collection_type_and_permissions_to_collections`
 
 - On the solr server:
     - copy https://raw.githubusercontent.com/uclibs/ucrate/develop/solr/config/solrconfig.xml to /var/solr/data/collection1/conf/solrconfig.xml
