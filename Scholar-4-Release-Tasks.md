@@ -11,6 +11,8 @@ Pre Deploy
 	
 Deploy
 
+- Follow https://github.com/uclibs/scholar_uc/wiki/Scholar%40UC-App-Workflow
+
 - Block access to scholar.uc.edu
 
 - Backup the rails database
