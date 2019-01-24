@@ -13,7 +13,9 @@ Deploy
 
 - Block access to scholar.uc.edu
 
-- Backup the database
+- Backup the rails database
+
+- Backup the curate_uc directories on each web server
 
 -  Ruby upgrade to 2.5.3
     - `sudo yum install readline-devel`
