@@ -15,6 +15,8 @@ Deploy
 
 - Block access to scholar.uc.edu
 
+- log out all users (change cookie name in config/initializers/session_store.rb)
+
 - Backup the rails database<br />`mysqldump curate -h ucdbeil6.private -u curate --port=3306 -p > production.mysqldump`
 
 - Backup the curate_uc directories on each web server
