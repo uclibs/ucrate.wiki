@@ -8,4 +8,8 @@
 * [Upcoming Tasks](Upcoming-Repository-Tasks)
 
 ### Resources
+* [Developer Guides](https://github.com/uclibs/Developer_Guides)
 * [Setting up a development app for an admin user](Setting-up-a-development-app-for-an-admin-user)
+
+### Samvera Documentation
+* [Knowledgebase](http://samvera.github.io/)
