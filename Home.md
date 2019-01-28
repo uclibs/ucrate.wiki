@@ -7,6 +7,9 @@
 * [Scholar@UC UCrate Merge Plan](Scholar@UC---UCrate-Merge-Plan)
 * [Upcoming Tasks](Upcoming-Repository-Tasks)
 
+### Server Environment
+* [How to wipe all content in Scholar@UC](https://github.com/uclibs/ucrate/wiki/How-to-wipe-all-content-in-Scholar@UC-(dev-&-qa))
+
 ### Resources
 * [Developer Guides](https://github.com/uclibs/Developer_Guides)
 * [Setting up a development app for an admin user](Setting-up-a-development-app-for-an-admin-user)
