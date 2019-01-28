@@ -1,5 +1,6 @@
 ### Application
 * [Scholar@UC App Workflow](Scholar%40UC-App-Workflow)
+* [Scholar@UC Manual Test Script](https://github.com/uclibs/ucrate/blob/develop/test_script.md)
 
 ### Planning
 * [Scholar 4.0 Release Tasks](Scholar-4-Release-Tasks)
