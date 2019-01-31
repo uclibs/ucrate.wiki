@@ -4,6 +4,7 @@
 
 ### Accounts
 * [Creating user accounts from the console](Creating-user-accounts-from-the-console)
+* [Deleting user accounts from the console](Deleting-user-accounts-from-the-console)
 
 ### Planning
 * [Scholar 4.0 Release Tasks](Scholar-4-Release-Tasks)
