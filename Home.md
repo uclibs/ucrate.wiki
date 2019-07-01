@@ -23,3 +23,4 @@
 
 ### Samvera Documentation
 * [Knowledgebase](http://samvera.github.io/)
+* [Samvera Connect 2019 Planning](Samvera-Connect-2019-Planning)
