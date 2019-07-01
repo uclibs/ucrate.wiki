@@ -1,3 +1,9 @@
+## Todo
+* Firm up travel plans
+* Submit travel requests (hotel, registration, etc.)
+* Submit proposals before August 4
+* Create poster by October
+
 ## Schedule
 * Oct 21: partner meeting and dev congress
 * Oct 22: workshops
