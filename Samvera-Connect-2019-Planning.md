@@ -4,7 +4,7 @@
 * Oct 23-25: conference
 
 ## Travel
-* Car pool
+* Car pool (who will drive?)
 * Leave: Sunday evening
 * Return: Friday evening
 
