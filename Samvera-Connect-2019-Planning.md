@@ -5,8 +5,8 @@
 
 ## Travel
 * Car pool
-• Leave: Sunday evening
-• Return: Friday evening
+* Leave: Sunday evening
+* Return: Friday evening
 
 ## Proposal ideas
 
