@@ -19,8 +19,8 @@ last_name | For creating | All works | no |  Needed in case the uploader doesn't
 access | no | All works | no |  Must be either `open`, `authenticated`, or `"restricted"` for private (defaults to private)
 title | For creating | All works | no | 
 creator | For creating | All works |  yes | 
-college | For creating | All works | no |  Must be a college in config/college_and_department.yml
-department | For creating | All works | yes |  
+college | no | All works | no |  Must be a college in config/college_and_department.yml. This field when not set will use the users current college
+department | no | All works | yes | This field when not set will use the users current department
 description | For creating | All works | no |  
 license | For creating | All works | no |  Must be a license in config/authorities/licenses.yml
 publisher | no | All works except Etds | yes | 
@@ -39,7 +39,8 @@ degree | no | Etds, Student Works | no |
 committee_member | no | Etds, Student Works | yes | 
 etd_publisher | no | Etds, Student Works | no | 
 journal_title | no | Articles | yes | 
-issn | no | Articles | yes | 
+issn | no | Articles | yes |
+attachments[][file] | no | All works | no | This a unique field. Since this allows files to be uploaded, it uses a special format to allow for it to be uploaded. In curl it looks like `-F 'attachments[][file]=@new_image.jpg'`, and you can submit this field multiple times. It currently only works when creating works.
 
 ## Multi-Valued Fields
 Multi-valued fields are fields that allow for multiple values in them. When using the website, there is a button that allows you to add another field. In the API, all you have to do is put a `|` between them. For example `"related_url": "www.google.com|www.bing.com"`.
