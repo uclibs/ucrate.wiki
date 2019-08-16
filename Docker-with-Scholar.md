@@ -10,6 +10,7 @@ After the image is built, it should exit with Successfully tagged. If it doesn't
 > It is recommended that you create a bash variable with the location of ucrate and use that instead of LOCATION_OF_UCRATE. You can use it to go to that location from the prompt and it is easier to change at a later date. 
 
 You should now see something that looks like `dev@c401310eb1b2:~/ucrate$`. Check to make sure that the ucrate directory was mounted correctly by running `ls -la`. If it shows the entire application, then you are good to go. If you want to deploy quickly, simply run `source script/docker.sh migrate` to run a script geared for docker setups to start everything and run all the necessary migrations for a new setup. If you are not using a new setup (has run outside of docker), then run `source script/docker.sh` instead.
+> If you get an error from Redis, you can run `rm dump.rdb` to potentially fix it. If rails complains about it being running already and you are sure that it isn't running, simply clear the file tmp/pids/server.pid and restart the server.
 
 ## Exit the container
 To exit the docker container, simply press `Ctrl + D` from the terminal to exit. Due to the way that the container was started, this will remove the container and clean up for you. You don't need to rebuild the image every time you start a container, however you can if you want to. If you don't want an old version of scholar, add the `--no-cache` option after the word build.
