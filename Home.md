@@ -7,6 +7,9 @@
 * [Deleting user accounts from the console](Deleting-user-accounts-from-the-console)
 * [Creating admin users](Creating-admin-users)
 
+### Manifest
+* [Content-Manifest](Content-Manifest)
+
 ### Planning
 * [Scholar 4.0 Release Tasks](Scholar-4-Release-Tasks)
 * [Scholar@UC UCrate Merge Plan](Scholar@UC---UCrate-Merge-Plan)
