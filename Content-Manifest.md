@@ -16,7 +16,7 @@ They all publish a csv report to the `vendor` folder in the app.
 
 If you need to add information to any of the reports, you will need to redefine it in the console. All of the report classes are defined here:[https://github.com/uclibs/ucrate/tree/develop/app/services](https://github.com/uclibs/ucrate/tree/develop/app/services)
 
-For other report types see:
+For legacy report classes see:
 [https://github.com/uclibs/curate/tree/develop/app/services](https://github.com/uclibs/curate/tree/develop/app/services)
 
 After redefining the class on the console, run the line from the matching [rake task](https://github.com/uclibs/curate/blob/develop/lib/tasks/manifest.rake) to generate the report. E.g., for works, you'd run `WorksReport.create_report`.
