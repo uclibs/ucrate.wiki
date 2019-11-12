@@ -7,8 +7,9 @@
 * [Deleting user accounts from the console](Deleting-user-accounts-from-the-console)
 * [Creating admin users](Creating-admin-users)
 
-### Manifest
+### Content
 * [Content-Manifest](Content-Manifest)
+* [Fixty-Check](Fixty-Check)
 
 ### Planning
 * [Scholar 4.0 Release Tasks](Scholar-4-Release-Tasks)
