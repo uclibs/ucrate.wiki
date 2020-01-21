@@ -108,7 +108,7 @@ Binary file * app/assets/images/ituc.png matches
 * app/views/layouts/scholar/_partner_branding.html.erb:https://samvera.org
 * app/views/layouts/scholar/_links.html.erb:http://libapps.libraries.uc.edu/scholarblog/
 * app/views/layouts/scholar/_links.html.erb:http://libraries.uc.edu/digital-scholarship/data-services
-* app/views/layouts/scholar/_links.html.erb:http://www.libraries.uc.edu/digital-scholarship.html
+* app/views/layouts/scholar/_links.html.erb:http://guides.libraries.uc.edu/datamanagementplanning
 * app/views/hyrax/file_sets/show.html.erb:https://github.com/samvera/hyrax/issues/1481
 * app/views/hyrax/file_sets/_show_pdf_helper.html.erb:https://get.adobe.com/reader/otherversions/
 * app/views/hyrax/homepage/_splash_controls.html.erb:https://flic.kr/p/3kBWs4
