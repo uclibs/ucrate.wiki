@@ -38,7 +38,7 @@
 
 1. Push the release branch to GitHub<br />`git push origin release`
 
-1. [Deploy to QA server] (Scholar@UC-App-Deployment-Procedures)
+1. [Deploy to QA server] https://git.uc.edu/UCLIBS/private_documentation/blob/master/Capistrano_Deploy.md
 
 1. Complete the Change Management Form.
 
