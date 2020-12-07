@@ -46,5 +46,5 @@ create_user | no | All works | no | This field allows you to create a user if th
 ## Multi-Valued Fields
 Multi-valued fields are fields that allow for multiple values in them. When using the website, there is a button that allows you to add another field. In the API, all you have to do is put a `|` between them. For example `"related_url": "www.google.com|www.bing.com"`.
 
-## Example
+## Example of Creating a Private Dataset with attached File
 curl -X POST   https://scholar-qa.uc.edu/api/concern/datasets   -H 'api-key: APIKEY'   -H 'Content-Type: multipart/form-data'   -F title=Title   -F email=hortongn@qamail.uc.edu   -F first_name=Glen   -F last_name=Horton   -F college=Libraries   -F 'department=Program or Department'   -F creator=Creator   -F description=Description   -F 'license=http://rightsstatements.org/vocab/InC/1.0/' -F 'attachments[][file]=@IMG_7755.JPG'
