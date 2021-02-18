@@ -13,6 +13,7 @@
 
 ### Deployment
 * [Deploy using Capistrano](Deploy-using-Capistrano)
+* [Scholar@UC App Workflow](Scholar@UC-App-Workflow)
 
 ### Development Environment
 * [How to Reset Solr & Fedora](How-to-Reset-Solr-&-Fedora)
