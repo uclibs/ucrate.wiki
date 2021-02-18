@@ -28,7 +28,7 @@
 
 1. Close the resolved issue.
 
-1. [Deploy to DEVELOPMENT]((Scholar@UC-Environment-Deployment-Procedure))
+1. [Deploy to DEVELOPMENT](https://github.com/uclibs/ucrate/wiki/Scholar@UC-Environment-Deployment-Procedure)
 
 1. Create a **release** branch based on the **develop** branch.<br />`git checkout -b release`
 
