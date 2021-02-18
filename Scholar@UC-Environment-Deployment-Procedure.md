@@ -6,6 +6,7 @@
 1. Password: See https://git.uc.edu/UCLIBS/config_vault/blob/master/scholar/scholar_accounts.md
 1. See https://git.uc.edu/UCLIBS/private_documentation/blob/master/Capistrano_Deploy.md for SERVER_NAME
 1. When the deployment is finished, check the log for errors.
+1. If you need to re-deploy, you will need to delete the /tmp/git-ssh-Scholar-dev-username.sh from SERVER_NAME
 1. Visit https://scholar-dev.uc.edu to verify the site is up.
 
 ### QA server
@@ -17,6 +18,7 @@
 1. Password: See https://git.uc.edu/UCLIBS/config_vault/blob/master/scholar/scholar_accounts.md
 1. See https://git.uc.edu/UCLIBS/private_documentation/blob/master/Capistrano_Deploy.md for SERVER_NAME
 1. When the deployment is finished, check the log for errors.
+1. If you need to re-deploy, you will need to delete the /tmp/git-ssh-Scholar-dev-username.sh from both SERVER_NAME_1 and SERVER_NAME_2
 1. Visit https://scholar-qa.uc.edu to verify the site is up.
 1. If a Security scan against QA is needed, set date for request of Security scan to be the date of deploy to QA.
 2. Visit Hailstorm and request scan: https://uc.teamdynamix.com/TDClient/Requests/ServiceDet?ID=5368
