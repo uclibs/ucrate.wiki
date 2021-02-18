@@ -10,6 +10,12 @@
 
 ### QA server
 1. Review Risk Matrix : https://github.com/uclibs/scholar_uc/issues/203
+1. Create a tunnel to BOTH SERVERS: `ssh 6+2@ssh-msb.ad.uc.edu -L 2222:SERVER_NAME_1:22 -L 2223:SERVER_NAME_2:22`
+1. Open new tab and `cd ucrate`
+1. Deploy: cap qa deploy
+1. Username: scholar
+1. Password: See https://git.uc.edu/UCLIBS/config_vault/blob/master/scholar/scholar_accounts.md
+1. See https://git.uc.edu/UCLIBS/private_documentation/blob/master/Capistrano_Deploy.md for SERVER_NAME
 1. When the deployment is finished, check the log for errors.
 1. Visit https://scholar-qa.uc.edu to verify the site is up.
 1. If a Security scan against QA is needed, set date for request of Security scan to be the date of deploy to QA.
