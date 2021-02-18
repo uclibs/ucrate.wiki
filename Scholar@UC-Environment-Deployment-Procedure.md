@@ -1,0 +1,18 @@
+### Dev server
+1. When the deployment is finished, check the log for errors.
+1. Visit https://scholar-dev.uc.edu to verify the site is up.
+
+### QA server
+1. Review Risk Matrix : https://github.com/uclibs/scholar_uc/issues/203
+1. When the deployment is finished, check the log for errors.
+1. Visit https://scholar-qa.uc.edu to verify the site is up.
+1. If a Security scan against QA is needed, set date for request of Security scan to be the date of deploy to QA.
+2. Visit Hailstorm and request scan: https://uc.teamdynamix.com/TDClient/Requests/ServiceDet?ID=5368
+1. If a Hailstorm scan will take place, await results and determine if remediation is necessary before moving on to Production server.
+
+### Production server
+
+1. Visit UCIT Change Request:  https://webapps2.uc.edu/ucit/changemgmt/ChangeManagementForm.aspx
+1. Wait for request approval.  Once approval has been received, communicate date and time to stake holders.
+1. When the deployment is finished, check the log for errors.
+1. Visit https://scholar.uc.edu to verify the site is up.
