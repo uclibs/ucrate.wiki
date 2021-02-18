@@ -1,6 +1,8 @@
 ### Dev server
 1. Create a tunnel: ssh 6+2@ssh-msb.ad.uc.edu -L 2222:SERVER_NAME:22
 1. Deploy: cap dev deploy
+1. Username: scholar
+1. Password: See https://git.uc.edu/UCLIBS/config_vault/blob/master/scholar/scholar_accounts.md
 1. See https://git.uc.edu/UCLIBS/private_documentation/blob/master/Capistrano_Deploy.md for SERVER_NAME
 1. When the deployment is finished, check the log for errors.
 1. Visit https://scholar-dev.uc.edu to verify the site is up.
