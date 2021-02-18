@@ -22,7 +22,7 @@
 
 1. On github.com, open a new pull request for your feature branch.
 
-1. Make sure Travis passes. https://travis-ci.org/uclibs/ucrate
+1. Make sure CircleCI passes.
 
 1. After someone else has merged the pull request, delete the feature branch.  **Do not merge your own pull requests.**
 
