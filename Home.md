@@ -12,7 +12,7 @@
 * [Fixty-Check](Fixty-Check)
 
 ### Deployment
-* [Deploy-using-Capistrano](Deploy-using-Capistrano)
+* [Deploy using Capistrano](Deploy-using-Capistrano)
 
 ### Development Environment
 * [How to Reset Solr & Fedora](How-to-Reset-Solr-&-Fedora)
