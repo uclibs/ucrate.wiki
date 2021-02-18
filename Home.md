@@ -11,13 +11,15 @@
 * [Content-Manifest](Content-Manifest)
 * [Fixty-Check](Fixty-Check)
 
+### Deployment
+
+### Development Environment
+* [How to Reset Solr & Fedora](How-to-Reset-Solr-&-Fedora)
+
 ### Planning
 * [Scholar 4.0 Release Tasks](Scholar-4-Release-Tasks)
 * [Scholar@UC UCrate Merge Plan](Scholar@UC---UCrate-Merge-Plan)
 * [Upcoming Tasks](Upcoming-Repository-Tasks)
-
-### Development Environment
-* [How to Reset Solr & Fedora](How-to-Reset-Solr-&-Fedora)
 
 ### Server Environment
 * [How to wipe all content in Scholar@UC](https://github.com/uclibs/ucrate/wiki/How-to-wipe-all-content-in-Scholar@UC-(dev-&-qa))
