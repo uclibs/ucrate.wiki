@@ -28,7 +28,7 @@
 
 1. Close the resolved issue.
 
-1. Deploy to Development: (Scholar@UC-Environment-Deployment-Procedure)
+1. [Deploy to DEV]((Scholar@UC-Environment-Deployment-Procedure)): (Scholar@UC-Environment-Deployment-Procedure)
 
 1. Create a **release** branch based on the **develop** branch.<br />`git checkout -b release`
 
