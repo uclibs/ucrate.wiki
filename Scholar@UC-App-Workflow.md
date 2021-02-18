@@ -1,7 +1,5 @@
 1. Clone the ucrate repo<br />`git clone git@github.com:uclibs/ucrate.git`<br />`cd ucrate`
 
-1. Run the script to update the local config files.<br />`script/copy_config_local.sh`
-
 1. Create a new feature branch based on the **develop** branch<br />`git checkout develop`<br />`git pull`<br />`git checkout -b feature/#issuenum-branch-name`
 
 1. Run bundler. (if bundler fails with mysql errors, comment out `gem 'mysql2'` in the Gemfile and run bundler again)<br />`bundle install`
