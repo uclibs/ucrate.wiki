@@ -46,11 +46,11 @@
 
 1. Update the **CHANGELOG.md** with changes for this release
 
-1. Merge the **release** branch into the **master** branch AND the **develop** branch.<br />`git checkout release`<br />`git pull`<br />`git checkout master`<br />`git pull`<br />`git merge release`<br />`git checkout develop`<br />`git pull`<br />`git merge release`
+1. Merge the **release** branch into the **main** branch AND the **develop** branch.<br />`git checkout release`<br />`git pull`<br />`git checkout main`<br />`git pull`<br />`git merge release`<br />`git checkout develop`<br />`git pull`<br />`git merge release`
 
-1. Push the master and develop branches to GitHub<br />`git checkout develop`<br />`git push origin develop`<br />`git checkout master`<br />`git push origin master`
+1. Push the main and develop branches to GitHub<br />`git checkout develop`<br />`git push origin develop`<br />`git checkout main`<br />`git push origin main`
 
-1. In the master branch, tag a new release in Git and push it to the remote<br />`git checkout master`<br />ex. `git tag -a v1.4.0 -m '10-01-2014'`<br />`git push --tags`
+1. In the main branch, tag a new release in Git and push it to the remote<br />`git checkout main`<br />ex. `git tag -a v1.4.0 -m '10-01-2014'`<br />`git push --tags`
 
 1. [Deploy to production server] (Scholar@UC-App-Deployment-Procedures) (**after change request has been approved**)
 
