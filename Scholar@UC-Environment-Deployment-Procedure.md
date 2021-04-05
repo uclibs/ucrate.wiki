@@ -21,8 +21,8 @@
 1. If you need to re-deploy, you will need to delete the /tmp/git-ssh-Scholar-dev-username.sh from both SERVER_NAME_1 and SERVER_NAME_2
 1. Visit https://scholar-qa.uc.edu to verify the site is up.
 1. If a Security scan against QA is needed, set date for request of Security scan to be the date of deploy to QA.
-2. Visit Hailstorm and request scan: https://uc.teamdynamix.com/TDClient/Requests/ServiceDet?ID=5368
-1. If a Hailstorm scan will take place, await results and determine if remediation is necessary before moving on to Production server.
+2. Visit Service Now and request scan:  https://ituc.service-now.com/sp?id=sc_cat_item&sys_id=7837d01c1bdb641047c6a6c6bc4bcbfb
+1. If a Service Now scan will take place, await results and determine if remediation is necessary before moving on to Production server.
 
 ### Production server
 
