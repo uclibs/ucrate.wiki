@@ -7,7 +7,7 @@
 
 1. Delete Fedora content:<br />`rm -rf /mnt/hydra/fcrepo/data/*`
 
-1. Wipe MySQL:<br />`mysql -u FedoraAdmin -p fcrepo`<br />mysql> `drop table MODESHAPE_REPOSITORY;`<br />mysql> `exit`
+1. Wipe MySQL:<br />`mysql -u FedoraAdmin -p fcrepo`<br />Password : FedoraAdmin <br />mysql> `drop table MODESHAPE_REPOSITORY;`<br />mysql> `exit`
 
 1. Start Fedora:<br />`/mnt/hydra/fcrepo/etc/fcrepo_start.sh`
 
