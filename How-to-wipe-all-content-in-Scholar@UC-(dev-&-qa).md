@@ -24,7 +24,7 @@
 
 1. Change to the app directory:<br />`cd /srv/apps/curate_uc`
 
-1. Set the environment for bundler:<br />`export PATH=$PATH:/srv/apps/.gem/ruby/2.5.0/bin`
+1. Set the environment for bundler:<br />`export PATH=$PATH:/srv/apps/.gem/ruby/2.7.0/bin`
 
 1. On the QA server rails will want you to set your environment: <br />`bundle exec rake db:environment:set RAILS_ENV=production`
 
