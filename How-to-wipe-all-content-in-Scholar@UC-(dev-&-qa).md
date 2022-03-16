@@ -28,7 +28,9 @@
 
 1. On the QA server rails will want you to set your environment: <br />`bundle exec rake db:environment:set RAILS_ENV=production`
 
-1. Reset and migrate the database:<br />`bundle exec rake db:drop RAILS_ENV=development` (Use `production` and `DISABLE_DATABASE_ENVIRONMENT_CHECK=1` for QA)<br />`bundle exec rake db:create RAILS_ENV=development` (Use `production` for QA)<br />`bundle exec rake db:migrate RAILS_ENV=development` (Use `production` for QA)
+1. If bundler gives you a problem as the scholar user, do a `gem install --user-install bundler:1.17.3`
+
+1. Reset and migrate the database:<br />`bundle exec rails db:drop RAILS_ENV=development` (Use `production` and `DISABLE_DATABASE_ENVIRONMENT_CHECK=1` for QA)<br />`bundle exec rails db:create RAILS_ENV=development` (Use `production` for QA)<br />`bundle exec rails db:migrate RAILS_ENV=development` (Use `production` for QA)
 
 1. Delete the contents of the following directories:<br />`rm -rf /mnt/common/scholar-derivatives/*`<br />`rm -rf /mnt/common/scholar-public-uploads/*`<br />`rm -rf /mnt/common/scholar-riif-cache/*`<br />`rm -rf /mnt/common/scholar-temp-uploads/*`<br />`rm -rf /mnt/common/avatars/*`
 
