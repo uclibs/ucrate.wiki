@@ -1,6 +1,6 @@
 The VLANs that IT@UC created for our servers limit which machines can access certain ports.  Solr and Fedora can now only be accessed from the web servers.  This requires us to set up an ssh tunnel that starts on our local computer, passes through the jump server, through the web server, and ends on the Solr or Fedora server.
 
-E.g.: Your computer -> jump server -> Scholar web server -> Fedora or Solr server
+E.g. Your computer -> jump server -> Scholar web server -> Fedora or Solr server
 
 Example to access the Scholar-dev Fedora web interface from your computer:
 
