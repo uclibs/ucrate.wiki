@@ -26,6 +26,7 @@
 
 ### Server Environment
 * [How to wipe all content in Scholar@UC](https://github.com/uclibs/ucrate/wiki/How-to-wipe-all-content-in-Scholar@UC-(dev-&-qa))
+* [Double tunnel to Fedora and Solr servers](Double-tunnel-to-Fedora-and-Solr-servers)
 
 ### Resources
 * [Developer Guides](https://github.com/uclibs/Developer_Guides)
