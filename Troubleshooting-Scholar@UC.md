@@ -160,18 +160,18 @@ _Provides file characterization_
 _Required by the Fedora application_
 
 #### Runs on these servers
-* libschpfl1 (scholar.uc.edu)
-* libschqfl1 (scholar-qa.uc.edu)
-* libschdal1 (scholar-dev.uc.edu)
+* libitdb (scholar.uc.edu)
+* libitdbtest (scholar-qa.uc.edu)
+* libitdbtest (scholar-dev.uc.edu)
 
 #### Start
-* `sudo systemctl start mysql.serevice`
+* `sudo systemctl start mysql.service`
 
 #### Stop
-* `sudo systemctl stop mysql.serevice`
+* `sudo systemctl stop mysql.service`
 
 #### Check if it's running
-* `sudo systemctl status mysql.serevice`
+* `sudo systemctl status mysql.service`
 
 #### Ports
 * 3306
@@ -195,11 +195,10 @@ _Required by the Fedora application_
 _Required by the Scholar@UC Rails application_
 
 #### Runs on these servers
-* ucdbeil6 (scholar.uc.edu)
-* ucdbqil6 (scholar-qa.uc.edu)
-* ucdbdil7 (scholar-dev.uc.edu)
+* libitdb (scholar.uc.edu)
+* libitdbtest (scholar-qa.uc.edu)
+* libitdbtest (scholar-dev.uc.edu)
 
-These databases run on separate servers managed by UCIT.  We do not have the ability to ssh into the database servers.
 
 ***
 
