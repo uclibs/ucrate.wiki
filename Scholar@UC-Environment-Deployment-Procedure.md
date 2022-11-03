@@ -3,7 +3,7 @@
 1. Open new tab and `cd ucrate`
 1. Deploy: cap dev deploy
 1. Username: scholar
-1. Password: See https://git.uc.edu/UCLIBS/config_vault/blob/master/scholar/scholar_accounts.md
+1. Password: See https://github.com/uclibs/config_vault
 1. See https://git.uc.edu/UCLIBS/private_documentation/blob/master/Capistrano_Deploy.md for SERVER_NAME
 1. When the deployment is finished, check the log for errors.
 1. If you need to re-deploy, you will need to delete the /tmp/git-ssh-Scholar-dev-username.sh from SERVER_NAME
