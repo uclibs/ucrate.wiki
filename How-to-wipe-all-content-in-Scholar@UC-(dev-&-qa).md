@@ -9,6 +9,9 @@
 
 1. Wipe MySQL:<br />`mysql -u FedoraAdmin -p fcrepo`<br />Password : FedoraAdmin <br />mysql> `drop table MODESHAPE_REPOSITORY;`<br />mysql> `exit`
 
+1. If this doesn't work you clean from rails console on one of the web servers :    require 'active_fedora/cleaner'
+    ActiveFedora::Cleaner.clean!
+
 1. Start Fedora:<br />`/mnt/hydra/fcrepo/etc/fcrepo_start.sh`
 
 ### Clear the Solr index
