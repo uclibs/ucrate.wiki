@@ -32,6 +32,8 @@
 
 1. Reset and migrate the database:<br />`bundle exec rails db:drop RAILS_ENV=development` (Use `production` and `DISABLE_DATABASE_ENVIRONMENT_CHECK=1` for QA)<br />`bundle exec rails db:create RAILS_ENV=development` (Use `production` for QA)<br />`bundle exec rails db:migrate RAILS_ENV=development` (Use `production` for QA)
 
+1. Since we are having a problem with the bundle exec rails db:create then you need to directly log in to the mysql database and create the scholar_qa table.<br /> mysql -h libitdbtest.libraries.uc.edu -u scholar -p
+
 1. Delete the contents of the following directories:<br />`rm -rf /mnt/common/scholar-derivatives/*`<br />`rm -rf /mnt/common/scholar-public-uploads/*`<br />`rm -rf /mnt/common/scholar-riif-cache/*`<br />`rm -rf /mnt/common/scholar-temp-uploads/*`<br />`rm -rf /mnt/common/avatars/*`
 
 1. Create the default admin set:<br />`bundle exec rails hyrax:default_admin_set:create RAILS_ENV=development` (Use `production` for QA)
