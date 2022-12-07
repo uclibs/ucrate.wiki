@@ -10,7 +10,8 @@ Example to access the Scholar-dev Fedora web interface from your computer:
 
 In the example above:
 * Your computer = localhost
-* jump server = sshap1prd01l.ad.uc.edu
+* jump server for DEV = sshap1prd01l.ad.uc.edu
+* jump server for QA/PROD = ssh-msb.ad.uc.edu
 * web server = libschdwl1.private
 * Solr server = libschdal1.private
 * Solr port = 8983
