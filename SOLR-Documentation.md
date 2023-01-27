@@ -5,6 +5,7 @@ Things we have to do to verify Solr 8 is ready for production.
 1. Review other configurations in Logging and log4j.xml
 1. Test Reindex v Samvera Reindex
 1. Time a FULL Reindex to determine how long it should take for our collection.
+1. just remove -XX:+UseLargePages JVM
 
 
 # Anaylze SOLR
