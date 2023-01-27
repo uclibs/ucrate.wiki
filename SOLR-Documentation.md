@@ -19,3 +19,5 @@ Things we have to do to verify Solr 8 is ready for production.
 Logger
 Core Admin
 Query
+
+## Blacklight Integration
