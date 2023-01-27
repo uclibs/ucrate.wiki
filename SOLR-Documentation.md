@@ -21,3 +21,55 @@ Core Admin
 Query
 
 ## Blacklight Integration
+
+## Steps to Update
+Set a FREEZE on Scholar content. 
+
+         	1. * Deploy cap deploy prod
+
+1. * 	•	Login into Web Server
+
+1. * 	Change Login Route /login /error (both web servers)
+1. * 	•	
+1. * 	•	Run rake hyrax:count RAILS_ENV=Production to get a count of all works in each work type.
+1. * 	•	
+1. * 	•	Run rake scholar:pidsout RAILS_ENV=Production
+
+1. * 	•	
+1. * 	•	Login into Solr Server  
+1. * 	•	As the root user, stop solr with service solr stop 
+1. * 	•	Back up /var/solr to ... tar -cvf solr.tar solr
+
+1. * 	CD /opt
+1. * 	•	
+1. * 	•	Delete the existing /opt/solr symlink... rm solr 
+1. * 	•	Download solr-8.11.1.tgz from https://solr.apache.org/downloads.html 
+1. * 	•	Uncompress solr-8.11.1.tgz to /opt/solr-8.11.1 
+1. * 	•	Create a new symlink for /opt/solr-8.11.1 to /opt/solr.... ln -s solr-8.11.1 solr
+1. * 	•	
+1. * 	•service so
+1. * 	•	As the root user, start solo with service solr start
+1. * 	•	
+1. * 	•	Delete everything from SOLR using the CURL command
+
+1. * 	•	curl http://localhost:8983/solr/collection1/update?commit=true -H "Content-Type: text/xml" --data-binary '<delete><query>*:*</query></delete>' 
+1. * 	•	Login into Web Server 
+1. * 	•	bundle exec rails console production on web server 
+1. * 	•	Run solr reindex (ActiveFedora::Base.reindex_everything)
+1. * 	•	
+1. * 	If reindex doesn’t run than you need to create a new core on solr with the existing name pointing to the correct xml files
+1. * 	•	
+1. * 	•	If there is anything wrong with the results, then run rake scholar:resave
+1. * 	•	
+1. * 	Run rake hyrax:count to get a count of all works in each work type and compare results.
+
+1. * 	•	Confirm upgrade was successful and release the FREEZE.
+
+
+
+## Steps to Maintain
+
+
+## Steps to Configure
+
+update, maintain, and configure
