@@ -11,6 +11,26 @@ Things we have to do to verify Solr 8 is ready for production.
 # Anaylze SOLR
 
 ## SOLR Cores and Schema.xml and SolrConfg.xml
+
+## SolrConfg.xml
+
+The solrconfig.xml file is the configuration file with the most parameters affecting Solr itself.
+
+While configuring Solr, you’ll work with solrconfig.xml often, either directly or via the [Config API](https://solr.apache.org/guide/8_8/config-api.html#config-api) to create "configuration overlays" (configoverlay.json) to override the values in solrconfig.xml.
+
+In solrconfig.xml, you configure important features such as:
+
+request handlers, which process the requests to Solr, such as requests to add documents to the index or requests to return results for a query
+
+listeners, processes that "listen" for particular query-related events; listeners can be used to trigger the execution of special code, such as invoking some common queries to warm-up caches
+
+the Request Dispatcher for managing HTTP communications
+
+the Admin Web interface
+
+parameters related to replication and duplication (these parameters are covered in detail in [Legacy Scaling and Distribution](https://solr.apache.org/guide/8_8/legacy-scaling-and-distribution.html#legacy-scaling-and-distribution))
+
+The solrconfig.xml file is located in the conf/ directory for each collection. Several well-commented example files can be found in the server/solr/configsets/ directories demonstrating best practices for many different types of installations.
 /var/solr
 
 ## SOLR Binaries and server configuration
