@@ -35,7 +35,7 @@ In solrconfig.xml, you configure important features such as:
 The solrconfig.xml file is located in the conf/ directory for each collection. Several well-commented example files can be found in the server/solr/configsets/ directories demonstrating best practices for many different types of installations.
 /var/solr
 
-### Schema.xml
+### Schema.xml : https://cwiki.apache.org/confluence/display/SOLR/SchemaXml
 
 Solr Uses Managed Schema by Default
 When a <schemaFactory/> is not explicitly declared in a solrconfig.xml file, Solr implicitly uses a ManagedIndexSchemaFactory, which is by default "mutable" and keeps schema information in a managed-schema file.
