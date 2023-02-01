@@ -10,6 +10,12 @@ Things we have to do to verify Solr 8 is ready for production.
 
 # Anaylze SOLR 8 : https://solr.apache.org/guide/8_8/
 
+## SOLR solr.xml
+
+[solr.xml](https://cwiki.apache.org/confluence/display/SOLR/CoreAdmin#CoreAdmin-Configuration) file prior to starting your servlet container. 
+
+$SOLR_HOME/lib
+
 ## SOLR Cores and Schema.xml and SolrConfg.xml
 
 ### SolrConfg.xml
