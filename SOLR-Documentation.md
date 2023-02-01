@@ -105,6 +105,9 @@ class MyModel < ActiveRecord::Base
       end
     end
 
+    /app/controllers/catalog_controller.rb (page per sort, fields to search, sort fields) 
+    https://github.com/projectblacklight/blacklight/wiki/Configuration---Solr-fields
+
 ## Steps to Update
 
 1. Set a FREEZE on Scholar content. 
