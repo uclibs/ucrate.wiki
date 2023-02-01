@@ -26,11 +26,43 @@ In solrconfig.xml, you configure important features such as:
 
 * the Request Dispatcher for managing HTTP communications
 
-### Admin Web interface
-
-
 The solrconfig.xml file is located in the conf/ directory for each collection. Several well-commented example files can be found in the server/solr/configsets/ directories demonstrating best practices for many different types of installations.
 /var/solr
+
+### Schema.xml
+
+Solr Uses Managed Schema by Default
+When a <schemaFactory/> is not explicitly declared in a solrconfig.xml file, Solr implicitly uses a ManagedIndexSchemaFactory, which is by default "mutable" and keeps schema information in a managed-schema file.
+
+ <!-- An example of Solr's implicit default behavior if no
+      no schemaFactory is explicitly defined.
+ -->
+  <schemaFactory class="ManagedIndexSchemaFactory">
+    <bool name="mutable">true</bool>
+    <str name="managedSchemaResourceName">managed-schema</str>
+  </schemaFactory>
+If you wish to explicitly configure ManagedIndexSchemaFactory the following options are available:
+
+mutable - controls whether changes may be made to the Schema data. This must be set to true to allow edits to be made with the Schema API.
+
+managedSchemaResourceName is an optional parameter that defaults to "managed-schema", and defines a new name for the schema file that can be anything other than “schema.xml”.
+
+With the default configuration shown above, you can use the [Schema API](https://solr.apache.org/guide/8_8/schema-api.html#schema-api) to modify the schema as much as you want, and then later change the value of mutable to false if you wish to "lock" the schema in place and prevent future changes.
+
+Classic schema.xml
+An alternative to using a managed schema is to explicitly configure a ClassicIndexSchemaFactory. ClassicIndexSchemaFactory requires the use of a schema.xml configuration file, and disallows any programatic changes to the Schema at run time. The schema.xml file must be edited manually and is only loaded only when the collection is loaded.
+
+  <schemaFactory class="ClassicIndexSchemaFactory"/>
+Switching from schema.xml to Managed Schema
+If you have an existing Solr collection that uses ClassicIndexSchemaFactory, and you wish to convert to use a managed schema, you can simply modify the solrconfig.xml to specify the use of the ManagedIndexSchemaFactory.
+
+Once Solr is restarted and it detects that a schema.xml file exists, but the managedSchemaResourceName file (i.e., “managed-schema”) does not exist, the existing schema.xml file will be renamed to schema.xml.bak and the contents are re-written to the managed schema file. If you look at the resulting file, you’ll see this at the top of the page:
+
+<!-- Solr managed schema - automatically generated - DO NOT EDIT -->
+You are now free to use the [Schema API](https://solr.apache.org/guide/8_8/schema-api.html#schema-api) as much as you want to make changes, and remove the schema.xml.bak.
+
+### Admin Web interface
+
 
 ## SOLR Binaries and server configuration
 /opt/solr
