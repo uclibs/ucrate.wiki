@@ -8,7 +8,7 @@ Things we have to do to verify Solr 8 is ready for production.
 1. just remove -XX:+UseLargePages JVM
 
 
-# Anaylze SOLR
+# Anaylze SOLR 8 : https://solr.apache.org/guide/8_8/
 
 ## SOLR Cores and Schema.xml and SolrConfg.xml
 
