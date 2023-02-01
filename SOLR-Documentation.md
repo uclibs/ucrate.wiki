@@ -80,6 +80,31 @@ Query
 
 ## Blacklight Integration
 
+https://github.com/projectblacklight/blacklight/wiki/Indexing-your-data-into-solr
+
+class MyModel < ActiveRecord::Base
+      after_save :index_record
+      before_destroy :remove_from_index
+
+      attr_accessible :field_i_want_to_index
+
+      def to_solr
+        # *_texts here is a dynamic field type specified in solrconfig.xml
+        {'id' => id,
+         'field_i_want_to_index_texts' => field_i_want_to_index}
+      end
+
+      def index_record
+        SolrService.add(self.to_solr)
+        SolrService.commit
+      end
+
+      def remove_from_index
+        SolrService.delete_by_id(self.id)
+        SolrService.commit
+      end
+    end
+
 ## Steps to Update
 
 1. Set a FREEZE on Scholar content. 
