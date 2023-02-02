@@ -140,4 +140,6 @@ class MyModel < ActiveRecord::Base
 
 ## Steps to Configure
 
-update, maintain, and configure
+## Tutorials
+
+https://www.nopio.com/blog/create-search-application-blacklight/
