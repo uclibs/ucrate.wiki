@@ -143,3 +143,5 @@ class MyModel < ActiveRecord::Base
 ## Tutorials
 
 https://www.nopio.com/blog/create-search-application-blacklight/
+https://solr.apache.org/guide/solr/latest/getting-started/solr-tutorial.html
+https://www.solrtutorial.com/solr-in-5-minutes.html
