@@ -1,4 +1,4 @@
-Fedora Content Transfer
+'''Fedora Content Transfer
 sudo su - tomcat
 /opt/tomcat/bin/shutdown.sh
 sudo systemctl stop mysqld
@@ -22,3 +22,4 @@ Service solr stop
 mv solr solr_qa
 Tar -xvf solr_prod.tar solr
 Service solr start
+'''
