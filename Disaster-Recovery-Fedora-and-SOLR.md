@@ -13,3 +13,12 @@ sudo chmod -R u+w data
 sudo systemctl start mysqld
 sudo -I
 runuser -l tomcat -c '/mnt/hydra/fcrepo/etc/fcrepo_start.sh'
+
+
+ SOLR
+
+Sudo -I
+Service solr stop
+mv solr solr_qa
+Tar -xvf solr_prod.tar solr
+Service solr start
