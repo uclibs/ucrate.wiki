@@ -1,4 +1,4 @@
-# This document shows what to do to transfer PROD content to QA 
+# Transfer PROD content to QA 
 ## Fedora
 1. Request transfer of content from UCIT : xxxx.xx.xx.xx:/ifs/data/hydramata/hydra-p1/fcrepo/ directory in the xxxx.xx.xx.xxx:/ifs/uclfs1/hydra-q1/fcrepo-prod/ directory.
 1. sudo su - tomcat
