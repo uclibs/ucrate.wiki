@@ -16,6 +16,7 @@
 
 ## SOLR
 
+1. Transfer content from SOLR QA /var/solr to PROD /var/solr_prod
 1. Sudo -I
 1. Service solr stop
 1. mv solr solr_qa
