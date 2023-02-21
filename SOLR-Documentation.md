@@ -1,13 +1,3 @@
-Things we have to do to verify Solr 8 is ready for production.
-1. Copy Production content (Fedora and SOLR) to QA.
-1. Confirm Files attach to work and collection membership remains intact.
-1. Update the HEAP Memory in the log4j.xml file in /etc
-1. Review other configurations in Logging and log4j.xml
-1. Test Reindex v Samvera Reindex
-1. Time a FULL Reindex to determine how long it should take for our collection.
-1. just remove -XX:+UseLargePages JVM
-
-
 # Anaylze SOLR 8 : https://solr.apache.org/guide/8_11/about-this-guide.html
 
 ## SOLR solr.xml
@@ -18,6 +8,8 @@ $SOLR_HOME/lib
 
 ## SOLR Cores and Schema.xml and SolrConfg.xml
 
+### conf.properties
+
 ### SolrConfg.xml : https://cwiki.apache.org/confluence/display/solr/SolrConfigXml#SolrConfigXml-lib
 
 The solrconfig.xml file is the configuration file with the most parameters affecting Solr itself.
@@ -27,6 +19,23 @@ While configuring Solr, you’ll work with solrconfig.xml often, either directly
 In solrconfig.xml, you configure important features such as:
 
 * request handlers, which process the requests to Solr, such as requests to add documents to the index or requests to return results for a query
+** search : 
+
+*** qf and pf
+qf and pf are used by default, if not otherwise specified by client. The default blacklight_config will use these for the "keywords" search.
+
+author_qf/author_pf, title_qf which the default blacklight_config will specify for those searches.
+
+*** defType
+**** disMax
+*** facet
+*** spellcheck
+ 
+
+* updateHandler : Determines index updates through commits.  Items are not searchable until they are committed.
+
+* Datadir and directoryFactory : Where and how Solr stores its indexes are configurable options.
+
 
 * listeners, processes that "listen" for particular query-related events; listeners can be used to trigger the execution of special code, such as invoking some common queries to warm-up caches
 
