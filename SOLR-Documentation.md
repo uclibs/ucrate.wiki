@@ -9,11 +9,10 @@ https://solr.apache.org/guide/8_11/about-this-guide.html
 
 $SOLR_HOME/lib
 
-## SOLR Cores and Schema.xml and SolrConfg.xml
-
 ### conf.properties
 
-### SolrConfg.xml : https://cwiki.apache.org/confluence/display/solr/SolrConfigXml#SolrConfigXml-lib
+### solrConfg.xml : 
+https://cwiki.apache.org/confluence/display/solr/SolrConfigXml#SolrConfigXml-lib
 
 The solrconfig.xml file is the configuration file with the most parameters affecting Solr itself.
 
