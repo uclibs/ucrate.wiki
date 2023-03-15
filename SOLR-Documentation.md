@@ -16,39 +16,8 @@ https://solr.apache.org/guide/8_11/about-this-guide.html
 [https://solr.apache.org/guide/8_11/configuring-logging.html](https://solr.apache.org/guide/8_11/configuring-logging.html)
 
 ## solrconfg.xml : 
-https://cwiki.apache.org/confluence/display/solr/SolrConfigXml#SolrConfigXml-lib
 
-The solrconfig.xml file is the configuration file with the most parameters affecting Solr itself.
-
-While configuring Solr, you’ll work with solrconfig.xml often, either directly or via the [Config API](https://solr.apache.org/guide/8_8/config-api.html#config-api) to create "configuration overlays" (configoverlay.json) to override the values in solrconfig.xml.
-
-In solrconfig.xml, you configure important features such as:
-
-* request handlers, which process the requests to Solr, such as requests to add documents to the index or requests to return results for a query
-** search : 
-
-*** qf and pf
-qf and pf are used by default, if not otherwise specified by client. The default blacklight_config will use these for the "keywords" search.
-
-author_qf/author_pf, title_qf which the default blacklight_config will specify for those searches.
-
-*** defType
-**** disMax
-*** facet
-*** spellcheck
- 
-
-* updateHandler : Determines index updates through commits.  Items are not searchable until they are committed.
-
-* Datadir and directoryFactory : Where and how Solr stores its indexes are configurable options.
-
-
-* listeners, processes that "listen" for particular query-related events; listeners can be used to trigger the execution of special code, such as invoking some common queries to warm-up caches
-
-* the Request Dispatcher for managing HTTP communications
-
-The solrconfig.xml file is located in the conf/ directory for each collection. Several well-commented example files can be found in the server/solr/configsets/ directories demonstrating best practices for many different types of installations.
-/var/solr
+[https://solr.apache.org/guide/8_11/configuring-solrconfig-xml.html](https://solr.apache.org/guide/8_11/configuring-solrconfig-xml.html)
 
 ### Schema.xml : https://cwiki.apache.org/confluence/display/SOLR/SchemaXml
 
