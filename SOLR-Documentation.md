@@ -56,6 +56,10 @@ class MyModel < ActiveRecord::Base
     end
 
 ```
+## Dynamic Fields
+
+[https://solr.apache.org/guide/8_11/dynamic-fields.html](https://solr.apache.org/guide/8_11/dynamic-fields.html)
+
 ## Catalog Controller
 
 [https://github.com/projectblacklight/blacklight/wiki/Configuration---Solr-fields](https://github.com/projectblacklight/blacklight/wiki/Configuration---Solr-fields)
