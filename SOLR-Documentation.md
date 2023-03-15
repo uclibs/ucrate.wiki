@@ -89,10 +89,10 @@ class MyModel < ActiveRecord::Base
 
 ## Steps to ReIndex
 
-* Connect to DTS Jump Server.
-* Use tmux to connect to web server.
-* bundle exec rails console production
-* ActiveFedora::Base.reindex_everything
+1. Connect to DTS Jump Server.
+1. Use tmux to connect to web server.
+1. bundle exec rails console production
+1. ActiveFedora::Base.reindex_everything
 
 
 ## Steps to Configure
