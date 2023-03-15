@@ -60,6 +60,10 @@ class MyModel < ActiveRecord::Base
 
 [https://github.com/projectblacklight/blacklight/wiki/Configuration---Solr-fields](https://github.com/projectblacklight/blacklight/wiki/Configuration---Solr-fields)
 
+## Search Builder
+
+[https://samvera.github.io/building-searches.html](https://samvera.github.io/building-searches.html)
+
 ## Steps to Update
 
 1. Set a FREEZE on Scholar content. 
@@ -93,6 +97,7 @@ class MyModel < ActiveRecord::Base
 1. Use tmux to connect to web server.
 1. bundle exec rails console production
 1. ActiveFedora::Base.reindex_everything
+1. ActiveFedora::Indexing.reindex_everything is overridden to actually call Samvera::NestingIndexer.reindex_all!
 
 
 ## Steps to Configure
