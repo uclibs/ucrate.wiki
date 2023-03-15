@@ -31,8 +31,6 @@ https://solr.apache.org/guide/8_11/about-this-guide.html
 
 [https://github.com/projectblacklight/blacklight/wiki/Indexing-your-data-into-solr](https://github.com/projectblacklight/blacklight/wiki/Indexing-your-data-into-solr)
 
-
-
 ```
 class MyModel < ActiveRecord::Base
       after_save :index_record
@@ -57,10 +55,10 @@ class MyModel < ActiveRecord::Base
       end
     end
 
-
 ```
-    /app/controllers/catalog_controller.rb (page per sort, fields to search, sort fields) 
-    https://github.com/projectblacklight/blacklight/wiki/Configuration---Solr-fields
+## Catalog Controller
+
+[https://github.com/projectblacklight/blacklight/wiki/Configuration---Solr-fields](https://github.com/projectblacklight/blacklight/wiki/Configuration---Solr-fields)
 
 ## Steps to Update
 
