@@ -5,9 +5,7 @@ https://solr.apache.org/guide/8_11/about-this-guide.html
 
 ## solr.xml
 
-[solr.xml](https://cwiki.apache.org/confluence/display/SOLR/CoreAdmin#CoreAdmin-Configuration) file prior to starting your servlet container. 
-
-$SOLR_HOME/lib
+[https://solr.apache.org/guide/8_11/format-of-solr-xml.html](https://solr.apache.org/guide/8_11/format-of-solr-xml.html)
 
 ## conf.properties
 
