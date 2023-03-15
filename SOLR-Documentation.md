@@ -99,6 +99,7 @@ class MyModel < ActiveRecord::Base
 1. ActiveFedora::Base.reindex_everything
 1. ActiveFedora::Indexing.reindex_everything is overridden to actually call Samvera::NestingIndexer.reindex_all!
 [https://samvera.github.io/nested-indexing.html](https://samvera.github.io/nested-indexing.html)
+1. Samvera::NestingIndexer.reindex_all!(extent: Hyrax::Adapters::NestingIndexAdapter::FULL_REINDEX)
 
 
 ## Steps to Configure
