@@ -27,17 +27,9 @@ https://solr.apache.org/guide/8_11/about-this-guide.html
 
 [https://solr.apache.org/guide/8_11/overview-of-the-solr-admin-ui.html](https://solr.apache.org/guide/8_11/overview-of-the-solr-admin-ui.html)
 
-## SOLR Binaries and server configuration
-/opt/solr
+# Blacklight Integration
 
-## GUI : /admin/info/
-Logger
-Core Admin
-Query
-
-## Blacklight Integration
-
-https://github.com/projectblacklight/blacklight/wiki/Indexing-your-data-into-solr
+[https://github.com/projectblacklight/blacklight/wiki/Indexing-your-data-into-solr](https://github.com/projectblacklight/blacklight/wiki/Indexing-your-data-into-solr)
 
 class MyModel < ActiveRecord::Base
       after_save :index_record
