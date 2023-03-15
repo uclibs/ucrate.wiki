@@ -1,7 +1,7 @@
 # SOLR 8 Guide : 
 https://solr.apache.org/guide/8_11/about-this-guide.html
 
-# SOLR 8 Configuration :
+# SOLR 8 Configuration : /var/solr
 
 ## solr.xml
 
@@ -10,6 +10,9 @@ https://solr.apache.org/guide/8_11/about-this-guide.html
 $SOLR_HOME/lib
 
 ## conf.properties
+
+## log4j.properties :
+This file is used to set the log location and rotation settings.
 
 ## solrconfg.xml : 
 https://cwiki.apache.org/confluence/display/solr/SolrConfigXml#SolrConfigXml-lib
