@@ -1,4 +1,4 @@
-# Anaylze SOLR 8 : https://solr.apache.org/guide/8_11/about-this-guide.html
+# SOLR 8 Guide : https://solr.apache.org/guide/8_11/about-this-guide.html
 
 ## SOLR solr.xml
 
