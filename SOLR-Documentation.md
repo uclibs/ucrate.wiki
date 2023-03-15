@@ -92,8 +92,24 @@ class MyModel < ActiveRecord::Base
 
 ## Steps to Configure
 
+ On the mysql server : /etc/my.cnf.d/mariadb-server.cnf and under the [mysqld] section add max_allowed_packet=128M restart mysqld service
+ On the mysql server : /etc/my.cnf.d/mariadb-server.cnf and under the [mysqld] section add wait_timeout=XXXX restart mysqld service
+
+ On the SOLR server : Add more RAM from 6 GB to 12 GB
+ On the SOLR server : Increase the HEAP size from 4GB to 10GB.
+ Update the HEAP Memory in the in /etc/default/solr.in.sh
+ SOLR_JAVA_MEM="-Xms4000m -Xmx4000m"
+ SOLR_JAVA_MEM="-Xms10000m -Xmx10000m"
+ RECOMMEND 8000m - 16000m
+ [https://solr.apache.org/guide/8_11/jvm-settings.html](https://solr.apache.org/guide/8_11/jvm-settings.html)
+
+ On the SOLR server : /etc/default/solr.in.sh
+ open file limit to 65000
+ max processes limit to 65000
+ GC_TUNE="-XX:-UseLargePages" JVM /etc/default/solr.in.sh
+
 ## Tutorials
 
-https://www.nopio.com/blog/create-search-application-blacklight/
-https://solr.apache.org/guide/solr/latest/getting-started/solr-tutorial.html
-https://www.solrtutorial.com/solr-in-5-minutes.html
+[https://www.nopio.com/blog/create-search-application-blacklight/](https://www.nopio.com/blog/create-search-application-blacklight/)
+[https://solr.apache.org/guide/solr/latest/getting-started/solr-tutorial.html](https://solr.apache.org/guide/solr/latest/getting-started/solr-tutorial.html)
+[https://www.solrtutorial.com/solr-in-5-minutes.html](https://www.solrtutorial.com/solr-in-5-minutes.html)
