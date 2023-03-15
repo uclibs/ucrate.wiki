@@ -87,7 +87,12 @@ class MyModel < ActiveRecord::Base
 1. Run rake hyrax:count to get a count of all works in each work type and compare results.
 1. Confirm upgrade was successful and release the FREEZE.
 
-## Steps to Maintain
+## Steps to ReIndex
+
+* Connect to DTS Jump Server.
+* Use tmux to connect to web server.
+* bundle exec rails console production
+* ActiveFedora::Base.reindex_everything
 
 
 ## Steps to Configure
