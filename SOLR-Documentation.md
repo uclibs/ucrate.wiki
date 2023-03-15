@@ -12,7 +12,8 @@ https://solr.apache.org/guide/8_11/about-this-guide.html
 [https://solr.apache.org/guide/8_11/defining-core-properties.html](https://solr.apache.org/guide/8_11/defining-core-properties.html)
 
 ## log4j.properties :
-This file is used to set the log location and rotation settings.
+
+[https://solr.apache.org/guide/8_11/configuring-logging.html](https://solr.apache.org/guide/8_11/configuring-logging.html)
 
 ## solrconfg.xml : 
 https://cwiki.apache.org/confluence/display/solr/SolrConfigXml#SolrConfigXml-lib
