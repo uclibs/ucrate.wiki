@@ -19,12 +19,13 @@ https://solr.apache.org/guide/8_11/about-this-guide.html
 
 [https://solr.apache.org/guide/8_11/configuring-solrconfig-xml.html](https://solr.apache.org/guide/8_11/configuring-solrconfig-xml.html)
 
-## Schema.xml : 
+## schema.xml : 
 
 [https://solr.apache.org/guide/8_11/overview-of-documents-fields-and-schema-design.html](https://solr.apache.org/guide/8_11/overview-of-documents-fields-and-schema-design.html)
 
-### Admin Web interface
+# Admin Web interface
 
+[https://solr.apache.org/guide/8_11/overview-of-the-solr-admin-ui.html](https://solr.apache.org/guide/8_11/overview-of-the-solr-admin-ui.html)
 
 ## SOLR Binaries and server configuration
 /opt/solr
