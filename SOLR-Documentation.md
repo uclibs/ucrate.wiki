@@ -1,7 +1,9 @@
 # SOLR 8 Guide : 
 https://solr.apache.org/guide/8_11/about-this-guide.html
 
-## SOLR solr.xml
+# SOLR 8 Configuration :
+
+## solr.xml
 
 [solr.xml](https://cwiki.apache.org/confluence/display/SOLR/CoreAdmin#CoreAdmin-Configuration) file prior to starting your servlet container. 
 
