@@ -36,7 +36,10 @@ When troubleshooting problems with Scholar@UC, it's best to start by looking at 
 
 #### Logs
 * /srv/apps/curate_uc/log (this is a symlink on both load balanced servers to /mnt/common/scholar-logs/)
-
+* Turn off detailed errors in config/environments/production.rb
+```
+config.consider_all_requests_local = false
+```
 ***
 
 ### Apache
