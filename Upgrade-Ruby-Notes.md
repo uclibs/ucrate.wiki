@@ -13,7 +13,7 @@ Steps for installing Ruby with RBENV
 1. If the version you need is missing, try upgrading ruby-build:
 
   `git -C /home/apache/.rbenv/plugins/ruby-build pull`
-1. RUBY_CONFIGURE_OPTS="--disable-dtrace" rbenv install 3.3.0
+1. RUBY_CONFIGURE_OPTS="--disable-dtrace" rbenv install version.number
 1. test the proper version is in place with ruby -v
 
 If bundler give you a problem, manually install
