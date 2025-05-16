@@ -16,3 +16,9 @@ The following is a procedure for creating user accounts from the console.
 exit
 
 Test the new user's login and then put the credentials in a https://privnote.com and email them the link.
+
+
+user = User.find_by(email: 'user@example.com')
+user.password = 'new_secure_password'
+user.password_confirmation = 'new_secure_password'
+user.save!
