@@ -251,9 +251,11 @@ _In-memory data store.  Used by Scholar to manage background worker queues._
 
 #### Start
 * `/usr/local/bin/redis-server --daemonize yes`
+* `sudo systemctl start redis`
 
 #### Stop
 * ``sudo kill `ps aux | grep 'redis-server' | grep -v grep | awk '{print $2}'` ``
+* `sudo systemctl stop redis`
 
 #### Check if it's running
 * `ps aux | grep 'redis-server' | grep -v grep`
@@ -323,11 +325,12 @@ _Processes background jobs like attaching files to works, characterization, and 
 1. `sudo su - scholar`
 1. `cd /srv/apps/curate_uc`
 1. `script/restart_sidekiq.sh production` (use `development` on scholar-dev)
-
+1. `sudo systemctl start sidekiq-scholar`
 #### Stop
 * `sudo su - scholar`
 * `cd /srv/apps/curate_uc`
 * `script/kill_sidekiq.sh`
+* `sudo systemctl stop sidekiq-scholar`
 
 #### Check if it's running
 * `ps aux | grep sidekiq | grep busy | grep -v grep`
