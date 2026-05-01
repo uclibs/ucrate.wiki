@@ -1,5 +1,5 @@
 ### Dev server
-1. Create a tunnel: `ssh 6+2@ssh-msb.ad.uc.edu -L 2222:SERVER_NAME:22`
+1. Create a tunnel: `ssh 6+2@sshap1prd01l.ad.uc.edu  -L 2222:SERVER_NAME:22`
 1. Open new tab and `cd ucrate`
 1. Deploy: cap dev deploy
 1. Username: scholar
@@ -11,7 +11,7 @@
 
 ### QA server
 1. Review Risk Matrix : https://github.com/uclibs/scholar_uc/issues/203
-1. Create a tunnel to BOTH SERVERS: `ssh 6+2@ssh-msb.ad.uc.edu -L 2222:SERVER_NAME_1:22 -L 2223:SERVER_NAME_2:22`
+1. Create a tunnel to BOTH SERVERS: `ssh 6+2@sshap1prd01l.ad.uc.edu  -L 2222:SERVER_NAME_1:22 -L 2223:SERVER_NAME_2:22`
 1. Open new tab and `cd ucrate`
 1. Deploy: cap qa deploy
 1. Username: scholar
@@ -28,5 +28,16 @@
 
 1. Visit UCIT Change Request:  https://webapps2.uc.edu/ucit/changemgmt/ChangeManagementForm.aspx
 1. Wait for request approval.  Once approval has been received, communicate date and time to stake holders.
+1. Create a tunnel to BOTH SERVERS: `ssh 6+2@sshap1prd01l.ad.uc.edu  -L 2222:SERVER_NAME_1:22 -L 2223:SERVER_NAME_2:22`
+1. Open new tab and `cd ucrate`
+1. Deploy: cap production deploy
+1. Username: scholar
 1. When the deployment is finished, check the log for errors.
 1. Visit https://scholar.uc.edu to verify the site is up.
+
+### Post Deploy Tasks on both servers
+
+1. sudo chmod -R 755 releases/20260430223844
+1. bundle exec rails assets:precompile
+1. Set FITS Path in config/initializers/hyrax.rb
+
