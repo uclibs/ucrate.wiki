@@ -148,7 +148,7 @@ _Provides file characterization_
 * (none)
 
 #### Configuration
-* (none)
+* PATH = /opt/fits/fits/fits.sh
 
 #### Logs
 * (none)
@@ -240,7 +240,7 @@ _Application server_
 
 ***
 
-### Redis
+### Redis (version 5.0.3)
 
 _In-memory data store.  Used by Scholar to manage background worker queues._
 
@@ -250,7 +250,7 @@ _In-memory data store.  Used by Scholar to manage background worker queues._
 * libschdwl1 (scholar-dev.uc.edu)
 
 #### Start
-* `/usr/local/bin/redis-server --daemonize yes`
+* `/usr/local/bin/redis-server --daemonize yes`(No longer used)
 * `sudo systemctl start redis`
 
 #### Stop
@@ -312,7 +312,7 @@ _Provides authentication via UC's Shibboleth_
 
 ***
 
-### Sidekiq
+### Sidekiq (version 6.5.5)
 
 _Processes background jobs like attaching files to works, characterization, and creating derivatives._
 
@@ -324,7 +324,7 @@ _Processes background jobs like attaching files to works, characterization, and 
 #### Start
 1. `sudo su - scholar`
 1. `cd /srv/apps/curate_uc`
-1. `script/restart_sidekiq.sh production` (use `development` on scholar-dev)
+1. `script/restart_sidekiq.sh production` (use `development` on scholar-dev) 
 1. `sudo systemctl start sidekiq-scholar`
 #### Stop
 * `sudo su - scholar`
