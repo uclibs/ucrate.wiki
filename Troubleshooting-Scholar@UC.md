@@ -122,6 +122,34 @@ _Object store for content in Scholar@UC._
    * Ex. `ssh vbbssh.ad.uc.edu -L 8080:libschqfl1:8080`
 * In browser visit `http://localhost:8080/fedora`
 
+#### Install
+(Tomcat repository version)
+# Install and setup
+dnf install tomcat
+systemctl stop tomcat
+cp -R /opt/tomcat/webapps/* /usr/share/tomcat/webapps/
+chown tomcat:tomcat -R /usr/share/tomcat/webapps/*
+
+#flatten fcrepo_config, fcrepo_variables, into /etc/sysconfig/tomcat, or copy from hydra
+
+# First startup
+setsebool -P tomcat_can_network_connect_db 1
+rm -rf /usr/share/tomcat/work/*
+systemctl enable --now tomcat
+
+# Fix selinux perms on nfs
+semodule -DB
+setenforce 1
+systemctl restart tomcat
+# Wait until repository-mysql.json gets denied with journalctl -u tomcat
+ausearch -m avc -ts recent | grep -i tomcat | audit2allow -M tomcat-fcrepo-nfs
+semodule -B
+
+# Install selinux perms
+cat tomcat-fcrepo-nfs.te
+semodule -i tomcat-fcrepo-nfs.pp
+systemctl restart tomcat
+
 ***
 
 ### Fits
